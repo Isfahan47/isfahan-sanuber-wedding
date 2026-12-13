@@ -210,6 +210,18 @@ body[data-lang=ur] #form legend{width:100%}
 .detail h2{margin:8px 0}#evInfo{border-top:1px solid var(--gold);margin-top:22px;padding-top:18px}#evInfo p{margin:8px 0}
 #evMap{display:inline-block;margin-top:12px;color:var(--rose)}#evMap[hidden]{display:none}
 </style>
+<style>
+/* desktop: compact event cards, invitation stays in view */
+.ev p.mini{display:none}
+@media (min-width:900px){
+.ev p.full{display:none}.ev p.mini{display:block;font-size:.85em}
+.ev{margin-bottom:10px;align-items:center}.ev div{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:14px;padding:8px 18px}
+.ev h3{grid-column:1}.ev p.mini{grid-column:1;margin:0}.ev a{grid-column:2;grid-row:1/span 2;margin:0;white-space:nowrap}
+.split>section{padding:24px 0}.split h2{margin-top:0}
+#inv{position:sticky;top:66px}
+.split .face{min-height:0;padding:24px 28px}
+}
+</style>
 <script>
 /* FILL IN LATER: date like "2027-03-14T11:00:00+05:30", time is the feast time (rukhsati: its own time) like "1:00 PM", venue as a place name or address */
 const EVENTS=[
@@ -262,7 +274,7 @@ function setLang(l){
  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
  $('list').replaceChildren(...EVENTS.map(e=>{const row=document.createElement('div');row.className='ev';row.innerHTML='<i><svg viewBox="0 0 32 32" aria-hidden="true">'+ICONS[e.id]+'</svg></i>';const d=document.createElement('div');row.append(d);
   const add=(tag,txt)=>{const n=document.createElement(tag);n.textContent=txt;d.append(n);return n};
-  add('h3',t[e.id]);info(e,t).forEach(s=>add('p',s));add('a',t.details+' ›').href='#event-'+e.id;
+  add('h3',t[e.id]);info(e,t).forEach(s=>add('p',s).className='full');add('p',e.date||e.venue?[e.date&&when(e,t),e.venue].filter(Boolean).join(' · '):t.soon).className='mini';add('a',t.details+' ›').href='#event-'+e.id;
   row.onclick=()=>{location.hash='event-'+e.id};
   return row}));
  showEvent();
