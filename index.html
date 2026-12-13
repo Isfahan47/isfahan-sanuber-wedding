@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Isfahan and Sanuber Wedding Invitation</title>
+<meta name="claude:search" content="A wedding invitation website for Mohammed Isfahan Ahmed and Dr. Sanuber Samdhani Tiltil in English, Urdu, Kannada and Telugu. Guests open the cover, flip the invitation card, see the celebrations and play soft music. Royal baby pink with gold arches and falling petals.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Serif+Kannada:wght@400;600&family=Noto+Serif+Telugu:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#f7cfdc;--blush:#fde9ef;--ivory:#fff8f4;--rose:#8e2f57;--ink:#4d2436;--gold:#b58a3c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:linear-gradient(180deg,var(--blush),var(--pink) 50%,var(--blush));color:var(--ink);font:19px/1.55 'Cormorant Garamond',serif;text-align:center;overflow-x:hidden}
+body[data-lang=ur]{font-family:'Noto Nastaliq Urdu',serif;line-height:2.4;font-size:17px}
+body[data-lang=kn]{font-family:'Noto Serif Kannada',serif;font-size:16px}
+body[data-lang=te]{font-family:'Noto Serif Telugu',serif;font-size:16px}
+h2{color:var(--rose);font-weight:600;font-size:1.6em;margin-bottom:14px}
+.name{font-family:'Great Vibes',cursive;color:var(--rose);font-size:2.5rem;line-height:1.25;font-weight:400}
+body[data-lang=ur] .name{font-family:'Noto Nastaliq Urdu',serif;font-size:1.7rem;line-height:2.3}
+body[data-lang=kn] .name,body[data-lang=te] .name{font-family:inherit;font-size:1.55rem;font-weight:600}
+button{font:inherit;cursor:pointer;color:var(--ivory);background:var(--rose);border:1px solid var(--gold);border-radius:99px;padding:8px 24px}
+button:focus-visible,a:focus-visible,.card:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+section{max-width:440px;margin:0 auto;padding:48px 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-lang="en">
+<style>
+.bar{position:sticky;top:0;z-index:5;display:flex;gap:6px;justify-content:center;flex-wrap:wrap;padding:8px;background:#fde9efee;border-bottom:1px solid var(--gold)}
+.bar button{font:14px/1.6 'Cormorant Garamond',serif;padding:4px 12px;background:none;color:var(--rose)}
+.bar button[aria-pressed=true]{background:var(--rose);color:var(--ivory)}
+.arch{max-width:360px;margin:0 auto;border:2px solid var(--gold);border-radius:200px 200px 18px 18px;padding:7px;background:var(--ivory);box-shadow:0 18px 40px #8e2f5730}
+.arch>div{border:1px solid var(--gold);border-radius:194px 194px 12px 12px;padding:64px 18px 34px}
+.bism{font:26px/2 'Amiri',serif;color:var(--gold)}
+.name.big{font-size:3.6rem!important}body[data-lang=ur] .name.big{font-size:2.3rem!important}body[data-lang=kn] .name.big,body[data-lang=te] .name.big{font-size:2.1rem!important}
+.petal{position:fixed;top:-20px;width:11px;height:15px;border-radius:80% 0 80% 0;background:#eea3bb;opacity:.7;pointer-events:none;animation:fall linear infinite;z-index:4}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(520deg)}}
+.rise{animation:rise 1.2s ease both}@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+</style>
+<style>
+#cover{position:fixed;inset:0;z-index:20;background:linear-gradient(160deg,#fde9ef,#f7cfdc);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:20px;transition:opacity .9s,visibility .9s}
+#cover.gone{opacity:0;visibility:hidden}
+#seal{width:170px;height:170px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b4517a,#8e2f57 70%);border:3px double #f0d9a8;box-shadow:0 12px 30px #8e2f5750;font:3.6rem 'Great Vibes',cursive;padding:0;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+#cover p{color:var(--rose);font-size:1.2em}
+</style>
+<div id="cover"><p class="bism" lang="ar" dir="rtl">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p><button id="seal" dir="ltr" aria-label="Open the invitation">I &amp; S</button><p data-t="open"></p></div>
+<nav class="bar" aria-label="Language and music">
+<button data-l="en">English</button><button data-l="ur">اردو</button><button data-l="kn">ಕನ್ನಡ</button><button data-l="te">తెలుగు</button><button id="music" aria-pressed="false">♫ Music</button>
+</nav>
+<section class="rise">
+<div class="arch"><div>
+<p class="bism" lang="ar" dir="rtl">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+<p data-t="heroLine"></p>
+<h1 class="name big" data-t="gShort"></h1><p class="small" data-t="groom"></p><p data-t="and"></p><h1 class="name big" data-t="bShort"></h1><p class="small" data-t="bride"></p>
+<div style="margin:14px -12px 0"><svg viewBox="0 30 360 150" width="100%" role="img" aria-label="Two hands holding each other"><path d="M0 62 L78 80 L70 142 L0 150 Z" fill="#4d2436" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M76 79 L90 82 L81 141 L68 142 Z" fill="#fff8f4" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M88 84 C112 86 128 74 150 74 C172 74 196 86 214 102 L212 134 C190 152 160 154 134 146 C116 140 100 138 83 138 Z" fill="#e8b996" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M360 56 L268 78 L276 134 L360 148 Z" fill="#e58fae" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M272 82 C252 86 236 80 214 80 C192 80 170 92 150 108 C142 116 148 128 160 124 L178 114 L172 142 C196 156 232 150 250 138 C258 133 266 132 275 132 Z" fill="#f3cdb0" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M170 116 C156 120 144 130 148 138 C153 146 166 136 178 128" fill="#f3cdb0" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M186 124 C172 128 160 138 164 146 C169 154 182 144 194 136" fill="#f3cdb0" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M204 128 C190 132 178 142 182 150 C187 158 200 148 212 140" fill="#f3cdb0" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M222 127 C208 131 196 141 200 149 C205 157 218 147 230 139" fill="#f3cdb0" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M138 77 C160 66 186 76 214 98 C224 107 216 118 204 112 C186 100 168 92 146 96" fill="#e8b996" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M277 80 Q269 108 280 133.0" fill="none" stroke="#b58a3c" stroke-width="5" stroke-linecap="round"/><path d="M286 78 Q278 108 289 134.6" fill="none" stroke="#8e2f57" stroke-width="5" stroke-linecap="round"/><path d="M295 76 Q287 108 298 136.2" fill="none" stroke="#b58a3c" stroke-width="5" stroke-linecap="round"/><path d="M304 74 Q296 108 307 137.8" fill="none" stroke="#8e2f57" stroke-width="5" stroke-linecap="round"/><path d="M313 72 Q305 108 316 139.4" fill="none" stroke="#b58a3c" stroke-width="5" stroke-linecap="round"/><path d="M178 139 L190 150" fill="none" stroke="#b58a3c" stroke-width="5" stroke-linecap="round"/><circle cx="240" cy="108" r="9" fill="none" stroke="#9a4a2f" stroke-width="1.5"/><circle cx="240" cy="108" r="3" fill="#9a4a2f"/><circle cx="240" cy="93" r="1.8" fill="#9a4a2f"/><circle cx="253" cy="100" r="1.8" fill="#9a4a2f"/><circle cx="253" cy="116" r="1.8" fill="#9a4a2f"/><circle cx="240" cy="123" r="1.8" fill="#9a4a2f"/><circle cx="227" cy="116" r="1.8" fill="#9a4a2f"/><circle cx="227" cy="100" r="1.8" fill="#9a4a2f"/><path d="M225 112 C214 116 210 108 216 106" fill="none" stroke="#9a4a2f" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+<p style="margin:14px 0 20px" data-t="soon"></p>
+<button data-t="view" onclick="document.getElementById('inv').scrollIntoView({behavior:'smooth'})"></button>
+</div></div>
+</section>
+
+<style>
+.card{perspective:1000px;cursor:pointer;max-width:360px;margin:0 auto;background:none}
+.flip{display:grid;transition:transform .9s;transform-style:preserve-3d}
+.card.on .flip{transform:rotateY(180deg)}
+.face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:2px solid var(--gold);border-radius:18px;padding:30px 18px;background:var(--ivory);box-shadow:inset 0 0 0 6px var(--ivory),inset 0 0 0 7px var(--gold),0 14px 30px #8e2f5728;display:flex;flex-direction:column;justify-content:center;min-height:430px}
+.back{transform:rotateY(180deg);background:var(--blush);box-shadow:inset 0 0 0 6px var(--blush),inset 0 0 0 7px var(--gold)}
+.mono{font:4rem 'Great Vibes',cursive;color:var(--gold)}
+.small{font-size:.85em;opacity:.8}
+</style>
+<section id="inv">
+<h2 data-t="invTitle"></h2>
+<div class="card" tabindex="0" role="button" aria-label="Turn the invitation card"><div class="flip">
+<div class="face"><p class="mono" dir="ltr">I &amp; S</p><p data-t="tap"></p></div>
+<div class="face back"><p data-t="invite"></p><p class="name" data-t="groom"></p><p class="small" data-par="g"></p><p data-t="and"></p><p class="name" data-t="bride"></p><p class="small" data-par="b"></p><p data-t="soon"></p></div>
+</div></div>
+<p style="margin-top:20px"><button id="save" data-t="save"></button></p>
+<p id="msg" class="small" role="status"></p>
+</section>
+
+<style>
+body[data-lang=en] .person .name{font-size:2rem}.person .name{text-wrap:balance}
+.person{background:var(--ivory);border:1px solid var(--gold);border-radius:18px;padding:22px 14px;margin-bottom:14px}
+</style>
+<section><h2 data-t="couple"></h2>
+<div class="person"><p class="name" data-t="groom"></p><p data-t="gEdu"></p><p data-t="gJob"></p><p class="small" data-t="gCity"></p></div>
+<div class="person"><p class="name" data-t="bride"></p><p data-t="bEdu"></p><p data-t="bJob"></p><p class="small" data-t="bCity"></p></div>
+</section>
+<style>
+#list{position:relative;text-align:start}
+#list::before{content:"";position:absolute;top:8px;bottom:8px;inset-inline-start:25px;border-inline-start:2px dashed var(--gold)}
+.ev{position:relative;display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+.ev i{flex:none;width:52px;height:52px;border-radius:50%;background:var(--ivory);border:2px solid var(--gold);display:grid;place-items:center}
+.ev i svg{width:30px;height:30px;fill:none;stroke:var(--rose);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ev div{flex:1;background:var(--ivory);border:1px solid var(--gold);border-radius:14px;padding:12px 14px}
+.ev h3{color:var(--rose);font-size:1.25em;font-weight:600}
+.ev a{color:var(--rose)}
+footer{padding:30px 20px 50px;color:var(--rose)}
+</style>
+<section><h2 data-t="events"></h2><div id="list"></div></section>
+
+<style>
+.count{display:flex;gap:10px;justify-content:center}
+.count div{width:92px;background:var(--rose);color:var(--ivory);border-radius:46px 46px 12px 12px;padding:18px 4px;border:1px solid var(--gold)}
+.count b{display:block;font:600 2rem 'Cormorant Garamond',serif}
+</style>
+<section id="countdown" hidden><h2 data-t="countTitle"></h2>
+<div class="count"><div><b id="d">—</b><span data-t="days"></span></div><div><b id="h">—</b><span data-t="hours"></span></div><div><b id="m">—</b><span data-t="mins"></span></div></div>
+</section>
+
+<style>#rsvp{display:inline-block;text-decoration:none;color:var(--ivory);background:var(--rose);border:1px solid var(--gold);border-radius:99px;padding:10px 26px}</style>
+<section><h2 data-t="rsvpTitle"></h2><p style="margin-bottom:16px" data-t="rsvpNote"></p><style>
+#form{text-align:start;background:var(--ivory);border:1px solid var(--gold);border-radius:18px;padding:18px;margin-bottom:18px}
+#form label{display:block;margin-bottom:10px}
+#form input[type=text],#form input[type=number],#form select{display:block;width:100%;font:16px/1.6 inherit;color:var(--ink);padding:6px 10px;border:1px solid var(--gold);border-radius:10px;background:#fff}
+#form fieldset{border:0}#form fieldset label{display:flex;gap:8px;align-items:center;margin:0}
+</style>
+<form id="form" onsubmit="return false">
+<label><span data-t="fName"></span><input type="text" id="fn" autocomplete="name"></label>
+<label><span data-t="fComing"></span><select id="fc"><option value="yes" data-t="yes"></option><option value="no" data-t="no"></option><option value="maybe" data-t="maybe"></option></select></label>
+<label><span data-t="fCount"></span><input type="number" id="fg" min="1" max="20" value="1" inputmode="numeric"></label>
+<label><span data-t="fSide"></span><select id="fs"><option value="groomSide" data-t="groomSide"></option><option value="brideSide" data-t="brideSide"></option></select></label>
+<fieldset><legend data-t="fEvents"></legend><div id="fe"></div></fieldset>
+</form>
+<a id="rsvp" data-t="rsvp" target="_blank" rel="noopener"></a></section>
+<footer data-t="closing"></footer>
+
+<script>
+/* FILL IN LATER: date like "2027-03-14T11:00:00+05:30", venue as a place name or address */
+const EVENTS=[
+ {id:'haldi',date:'',venue:''},{id:'mehendi',date:'',venue:''},
+ {id:'nikah',date:'',venue:''},{id:'rukhsati',date:'',venue:''},{id:'walima',date:'',venue:''}];
+const T={
+en:{rsvpHead:"RSVP for Isfahan and Sanuber's wedding",fName:"Your name",fComing:"Are you attending?",yes:"Yes",no:"No",maybe:"Not sure yet",fCount:"Number of people, including you",fSide:"Which side?",groomSide:"Groom's side",brideSide:"Bride's side",fEvents:"Which events?",open:"Tap the seal to open",heroLine:"The wedding of",gShort:"Isfahan",bShort:"Sanuber",gOne:"Data Science graduate · Melbourne",bOne:"General Physician · Georgia",son:"S/o",daughter:"D/o",parTbd:"(parents' names to be added)",rsvpTitle:"RSVP",rsvpNote:"Let us know if you can join us.",rsvp:"Reply on WhatsApp",rsvpMsg:"Assalamu alaikum! I would love to attend Isfahan and Sanuber's wedding.",invite:'Together with their families, request the pleasure of your company at the wedding of',groom:'Mohammed Isfahan Ahmed',bride:'Dr. Sanuber Samdhani Tiltil',and:'&',soon:'Date and venue to be decided',view:'View invitation',invTitle:'The Invitation',tap:'Tap the card to open',blessing:'With the blessings of Allah, you are warmly invited to celebrate the marriage of',save:'Save invitation image',events:'Celebrations',date:'Date',venue:'Venue',tbd:'To be decided',map:'Directions',countTitle:'Until we celebrate',days:'Days',hours:'Hours',mins:'Minutes',countNote:'The countdown begins once the Nikah date is set.',couple:'The Couple',gEdu:'Master of Data Science, Australia',gJob:'Assistant Manager at Jasbe',gCity:'Melbourne, Australia',bEdu:'MBBS and MD, Georgia',bJob:'Practising General Physician',bCity:'Georgia',mel:'Melbourne',geo:'Georgia',closing:'We look forward to your presence and your duas.',
+ mangni:'Engagement (Mangni)',haldi:'Haldi',mehendi:'Mehendi',nikah:'Nikah',rukhsati:'Rukhsati',walima:'Walima'},
+ur:{rsvpHead:"اصفہان اور صنوبر کی شادی کا جواب",fName:"آپ کا نام",fComing:"کیا آپ تشریف لائیں گے؟",yes:"جی ہاں",no:"نہیں",maybe:"ابھی طے نہیں",fCount:"آپ سمیت کتنے افراد",fSide:"کس طرف سے؟",groomSide:"دولہا والے",brideSide:"دلہن والے",fEvents:"کن تقریبات میں؟",open:"کھولنے کے لیے مہر کو چھوئیں",heroLine:"شادی خانہ آبادی",gShort:"اصفہان",bShort:"صنوبر",gOne:"ڈیٹا سائنس گریجویٹ · میلبورن",bOne:"جنرل فزیشن · جارجیا",son:"فرزند:",daughter:"دختر:",parTbd:"(والدین کے نام بعد میں)",rsvpTitle:"جواب دیں",rsvpNote:"ہمیں بتائیں کہ آپ تشریف لا رہے ہیں۔",rsvp:"واٹس ایپ پر جواب دیں",rsvpMsg:"السلام علیکم! میں اصفہان اور صنوبر کی شادی میں شرکت کروں گا/گی۔",invite:'اپنے اہلِ خانہ کے ساتھ آپ کو شادی کی تقریب میں شرکت کی دعوت دیتے ہیں',groom:'محمد اصفہان احمد',bride:'ڈاکٹر صنوبر صمدانی تلتل',and:'اور',soon:'تاریخ اور مقام بعد میں طے ہوں گے',view:'دعوت نامہ دیکھیں',invTitle:'دعوت نامہ',tap:'کارڈ کھولنے کے لیے چھوئیں',blessing:'اللہ کے فضل و کرم سے آپ کو نکاح کی خوشیوں میں شرکت کی پرخلوص دعوت ہے',save:'دعوت نامے کی تصویر محفوظ کریں',events:'تقریبات',date:'تاریخ',venue:'مقام',tbd:'بعد میں طے ہوگا',map:'راستہ دیکھیں',countTitle:'جشن میں باقی وقت',days:'دن',hours:'گھنٹے',mins:'منٹ',countNote:'نکاح کی تاریخ طے ہوتے ہی الٹی گنتی شروع ہوگی۔',couple:'دولہا اور دلہن',gEdu:'ماسٹر آف ڈیٹا سائنس، آسٹریلیا',gJob:'اسسٹنٹ منیجر، Jasbe',gCity:'میلبورن، آسٹریلیا',bEdu:'ایم بی بی ایس اور ایم ڈی، جارجیا',bJob:'جنرل فزیشن',bCity:'جارجیا',mel:'میلبورن',geo:'جارجیا',closing:'ہمیں آپ کی تشریف آوری اور دعاؤں کا انتظار رہے گا۔',
+ mangni:'منگنی',haldi:'ہلدی',mehendi:'مہندی',nikah:'نکاح',rukhsati:'رخصتی',walima:'ولیمہ'},
+kn:{rsvpHead:"ಇಸ್ಫಹಾನ್ ಮತ್ತು ಸನೂಬರ್ ಮದುವೆಗೆ ಉತ್ತರ",fName:"ನಿಮ್ಮ ಹೆಸರು",fComing:"ನೀವು ಬರುತ್ತೀರಾ?",yes:"ಹೌದು",no:"ಇಲ್ಲ",maybe:"ಇನ್ನೂ ಖಚಿತವಿಲ್ಲ",fCount:"ನೀವು ಸೇರಿ ಎಷ್ಟು ಜನ",fSide:"ಯಾವ ಕಡೆಯವರು?",groomSide:"ವರನ ಕಡೆ",brideSide:"ವಧುವಿನ ಕಡೆ",fEvents:"ಯಾವ ಸಮಾರಂಭಗಳಿಗೆ?",open:"ತೆರೆಯಲು ಮುದ್ರೆಯನ್ನು ಮುಟ್ಟಿ",heroLine:"ವಿವಾಹ ಮಹೋತ್ಸವ",gShort:"ಇಸ್ಫಹಾನ್",bShort:"ಸನೂಬರ್",gOne:"ಡೇಟಾ ಸೈನ್ಸ್ ಪದವೀಧರ · ಮೆಲ್ಬರ್ನ್",bOne:"ಜನರಲ್ ಫಿಸಿಶಿಯನ್ · ಜಾರ್ಜಿಯಾ",son:"ಇವರ ಪುತ್ರ:",daughter:"ಇವರ ಪುತ್ರಿ:",parTbd:"(ಪೋಷಕರ ಹೆಸರು ಸೇರಿಸಬೇಕಿದೆ)",rsvpTitle:"ನಿಮ್ಮ ಉತ್ತರ",rsvpNote:"ನೀವು ಬರುತ್ತೀರಾ ಎಂದು ತಿಳಿಸಿ.",rsvp:"ವಾಟ್ಸ್ಆ್ಯಪ್‌ನಲ್ಲಿ ಉತ್ತರಿಸಿ",rsvpMsg:"ಅಸ್ಸಲಾಮು ಅಲೈಕುಮ್! ಇಸ್ಫಹಾನ್ ಮತ್ತು ಸನೂಬರ್ ಅವರ ಮದುವೆಗೆ ನಾನು ಬರುತ್ತೇನೆ.",invite:'ತಮ್ಮ ಕುಟುಂಬಗಳೊಂದಿಗೆ ವಿವಾಹ ಸಮಾರಂಭಕ್ಕೆ ನಿಮ್ಮನ್ನು ಆದರದಿಂದ ಆಹ್ವಾನಿಸುತ್ತಾರೆ',groom:'ಮೊಹಮ್ಮದ್ ಇಸ್ಫಹಾನ್ ಅಹ್ಮದ್',bride:'ಡಾ. ಸನೂಬರ್ ಸಮ್ದಾನಿ ತಿಲ್ತಿಲ್',and:'ಮತ್ತು',soon:'ದಿನಾಂಕ ಮತ್ತು ಸ್ಥಳ ಇನ್ನೂ ನಿರ್ಧರಿಸಬೇಕಿದೆ',view:'ಆಮಂತ್ರಣ ನೋಡಿ',invTitle:'ಆಮಂತ್ರಣ',tap:'ಕಾರ್ಡ್ ತೆರೆಯಲು ಮುಟ್ಟಿ',blessing:'ಅಲ್ಲಾಹನ ಅನುಗ್ರಹದಿಂದ, ಈ ವಿವಾಹ ಸಂಭ್ರಮಕ್ಕೆ ನಿಮಗೆ ಹೃತ್ಪೂರ್ವಕ ಸ್ವಾಗತ',save:'ಆಮಂತ್ರಣ ಚಿತ್ರ ಉಳಿಸಿ',events:'ಸಮಾರಂಭಗಳು',date:'ದಿನಾಂಕ',venue:'ಸ್ಥಳ',tbd:'ನಿರ್ಧರಿಸಬೇಕಿದೆ',map:'ದಾರಿ',countTitle:'ಸಂಭ್ರಮಕ್ಕೆ ಉಳಿದ ಸಮಯ',days:'ದಿನ',hours:'ಗಂಟೆ',mins:'ನಿಮಿಷ',countNote:'ನಿಕಾಹ್ ದಿನಾಂಕ ನಿಗದಿಯಾದ ನಂತರ ಕ್ಷಣಗಣನೆ ಆರಂಭವಾಗುತ್ತದೆ.',couple:'ವಧು ವರರು',gEdu:'ಮಾಸ್ಟರ್ ಆಫ್ ಡೇಟಾ ಸೈನ್ಸ್, ಆಸ್ಟ್ರೇಲಿಯಾ',gJob:'ಸಹಾಯಕ ವ್ಯವಸ್ಥಾಪಕ, Jasbe',gCity:'ಮೆಲ್ಬರ್ನ್, ಆಸ್ಟ್ರೇಲಿಯಾ',bEdu:'ಎಂಬಿಬಿಎಸ್ ಮತ್ತು ಎಂಡಿ, ಜಾರ್ಜಿಯಾ',bJob:'ಜನರಲ್ ಫಿಸಿಶಿಯನ್',bCity:'ಜಾರ್ಜಿಯಾ',mel:'ಮೆಲ್ಬರ್ನ್',geo:'ಜಾರ್ಜಿಯಾ',closing:'ನಿಮ್ಮ ಆಗಮನ ಮತ್ತು ದುಆಗಳನ್ನು ನಿರೀಕ್ಷಿಸುತ್ತೇವೆ.',
+ mangni:'ನಿಶ್ಚಿತಾರ್ಥ (ಮಂಗ್ನಿ)',haldi:'ಹಲ್ದಿ',mehendi:'ಮೆಹಂದಿ',nikah:'ನಿಕಾಹ್',rukhsati:'ರುಖ್ಸತಿ',walima:'ವಲೀಮಾ'},
+te:{rsvpHead:"ఇస్ఫహాన్, సనూబర్ వివాహానికి సమాధానం",fName:"మీ పేరు",fComing:"మీరు వస్తున్నారా?",yes:"అవును",no:"లేదు",maybe:"ఇంకా తెలియదు",fCount:"మీతో కలిపి ఎంత మంది",fSide:"ఎవరి తరఫు?",groomSide:"వరుడి తరఫు",brideSide:"వధువు తరఫు",fEvents:"ఏ వేడుకలకు?",open:"తెరవడానికి ముద్రను తాకండి",heroLine:"వివాహ మహోత్సవం",gShort:"ఇస్ఫహాన్",bShort:"సనూబర్",gOne:"డేటా సైన్స్ గ్రాడ్యుయేట్ · మెల్బోర్న్",bOne:"జనరల్ ఫిజీషియన్ · జార్జియా",son:"కుమారుడు:",daughter:"కుమార్తె:",parTbd:"(తల్లిదండ్రుల పేర్లు చేర్చాలి)",rsvpTitle:"మీ సమాధానం",rsvpNote:"మీరు వస్తున్నారో తెలియజేయండి.",rsvp:"వాట్సాప్‌లో తెలియజేయండి",rsvpMsg:"అస్సలాము అలైకుమ్! ఇస్ఫహాన్, సనూబర్ వివాహానికి నేను వస్తాను.",invite:'తమ కుటుంబాలతో కలిసి వివాహ వేడుకకు మిమ్మల్ని సాదరంగా ఆహ్వానిస్తున్నారు',groom:'మొహమ్మద్ ఇస్ఫహాన్ అహ్మద్',bride:'డా. సనూబర్ సమ్దానీ తిల్తిల్',and:'మరియు',soon:'తేదీ మరియు వేదిక ఇంకా నిర్ణయించాల్సి ఉంది',view:'ఆహ్వానం చూడండి',invTitle:'ఆహ్వానం',tap:'కార్డు తెరవడానికి తాకండి',blessing:'అల్లాహ్ దీవెనలతో, ఈ వివాహ వేడుకకు మీకు హృదయపూర్వక స్వాగతం',save:'ఆహ్వాన చిత్రం సేవ్ చేయండి',events:'వేడుకలు',date:'తేదీ',venue:'వేదిక',tbd:'ఇంకా నిర్ణయించాలి',map:'దారి',countTitle:'వేడుకకు మిగిలిన సమయం',days:'రోజులు',hours:'గంటలు',mins:'నిమిషాలు',countNote:'నికాహ్ తేదీ ఖరారైన తర్వాత కౌంట్‌డౌన్ మొదలవుతుంది.',couple:'వధూవరులు',gEdu:'మాస్టర్ ఆఫ్ డేటా సైన్స్, ఆస్ట్రేలియా',gJob:'అసిస్టెంట్ మేనేజర్, Jasbe',gCity:'మెల్బోర్న్, ఆస్ట్రేలియా',bEdu:'ఎంబీబీఎస్ మరియు ఎండీ, జార్జియా',bJob:'జనరల్ ఫిజీషియన్',bCity:'జార్జియా',mel:'మెల్బోర్న్',geo:'జార్జియా',closing:'మీ రాక కోసం, మీ దువాల కోసం ఎదురుచూస్తున్నాం.',
+ mangni:'నిశ్చితార్థం (మంగ్నీ)',haldi:'హల్దీ',mehendi:'మెహందీ',nikah:'నిఖా',rukhsati:'రుఖ్సతీ',walima:'వలీమా'}};
+const ICONS={
+mangni:'<circle cx="16" cy="20" r="8"/><path d="M12 8h8l-4 5z"/>',
+haldi:'<path d="M5 16h22c-1 7-6 10-11 10S6 23 5 16z"/><path d="M11 11c0-3 3-3 3-6M19 11c0-3 3-3 3-6"/>',
+mehendi:'<path d="M6 26C6 12 16 5 27 5c0 12-7 21-21 21zM6 26L20 12"/>',
+nikah:'<path d="M20 5a11 11 0 1 0 7 17A9 9 0 0 1 20 5z"/><path d="M24 8v6M21 11h6"/>',
+rukhsati:'<path d="M5 22v-7l4-6h12l6 8v5zM5 16h22"/><circle cx="10" cy="24" r="2.5"/><circle cx="22" cy="24" r="2.5"/>',
+walima:'<path d="M5 23h22M7 23a9 9 0 0 1 18 0M16 14v-3"/><circle cx="16" cy="9" r="2"/>'};
+/* FILL IN LATER: parents' names, and the WhatsApp number for RSVPs (digits with country code) */
+const PARENTS={
+en:{g:'Mumshad Ahmed Nazeer and Anees Fathima Yasmeen Mumshad',b:'Roshan Zameer Tiltil and Naseema Roshan'},
+ur:{g:'ممشاد احمد نذیر اور انیس فاطمہ یاسمین ممشاد',b:'روشن ضمیر تلتل اور نسیمہ روشن'},
+kn:{g:'ಮುಮ್ಶಾದ್ ಅಹ್ಮದ್ ನಜೀರ್ ಮತ್ತು ಅನೀಸ್ ಫಾತಿಮಾ ಯಾಸ್ಮೀನ್ ಮುಮ್ಶಾದ್',b:'ರೋಶನ್ ಜಮೀರ್ ತಿಲ್ತಿಲ್ ಮತ್ತು ನಸೀಮಾ ರೋಶನ್'},
+te:{g:'ముమ్షాద్ అహ్మద్ నజీర్ మరియు అనీస్ ఫాతిమా యాస్మీన్ ముమ్షాద్',b:'రోషన్ జమీర్ తిల్తిల్ మరియు నసీమా రోషన్'}},RSVP_NUMBER='';
+let L='en';
+const $=id=>document.getElementById(id);
+function when(e,t){return e.date?new Date(e.date).toLocaleString(L+'-IN',{dateStyle:'full',timeStyle:'short'}):t.tbd}
+function setLang(l){
+ L=l;const t=T[l];document.body.dataset.lang=l;document.documentElement.lang=l;document.body.dir=l==='ur'?'rtl':'ltr';
+ document.querySelectorAll('[data-t]').forEach(n=>n.textContent=t[n.dataset.t]);
+ document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ $('list').replaceChildren(...EVENTS.map(e=>{const row=document.createElement('div');row.className='ev';row.innerHTML='<i><svg viewBox="0 0 32 32" aria-hidden="true">'+ICONS[e.id]+'</svg></i>';const d=document.createElement('div');row.append(d);
+  const add=(tag,txt)=>{const n=document.createElement(tag);n.textContent=txt;d.append(n);return n};
+  add('h3',t[e.id]);add('p',t.date+': '+when(e,t));add('p',t.venue+': '+(e.venue||t.tbd));
+  if(e.venue)add('a',t.map).href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(e.venue);
+  return row}));
+ $('msg').textContent='';
+ document.querySelectorAll('[data-par]').forEach(n=>{const k=n.dataset.par;n.textContent=(k==='g'?t.son:t.daughter)+' '+PARENTS[L][k]});
+ const picked=[...document.querySelectorAll('#fe input:checked')].map(i=>i.value);
+ $('fe').replaceChildren(...EVENTS.map(e=>{const lb=document.createElement('label'),i=document.createElement('input');i.type='checkbox';i.value=e.id;i.checked=picked.includes(e.id);lb.append(i,t[e.id]);return lb}));
+ reply();
+}
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+const card=document.querySelector('.card');
+card.onclick=()=>card.classList.toggle('on');
+card.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();card.click()}};
+function tick(){const n=EVENTS.find(e=>e.id==='nikah');if(!n.date)return;$('countdown').hidden=false;const s=Math.max(0,(new Date(n.date)-Date.now())/6e4);
+ $('d').textContent=Math.floor(s/1440);$('h').textContent=Math.floor(s/60%24);$('m').textContent=Math.floor(s%60)}
+setInterval(tick,10000);
+for(let i=0;i<14;i++){const p=document.createElement('i');p.className='petal';p.style.cssText=`left:${Math.random()*100}vw;animation-duration:${9+Math.random()*9}s;animation-delay:-${Math.random()*15}s`;document.body.append(p)}
+/* soft original music-box melody, generated in the browser */
+let ac,timer,step=0;
+const NOTES=[523,659,784,659,587,698,880,698,494,587,784,587,523,659,1047,784];
+function note(f){const o=ac.createOscillator(),g=ac.createGain(),n=ac.currentTime;o.frequency.value=f;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.0001,n);g.gain.exponentialRampToValueAtTime(.07,n+.02);g.gain.exponentialRampToValueAtTime(.0001,n+1.4);o.start(n);o.stop(n+1.5)}
+$('music').onclick=()=>{const b=$('music');
+ if(timer){clearInterval(timer);timer=0;b.setAttribute('aria-pressed',false);return}
+ ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();
+ const play=()=>{note(NOTES[step%16]);if(step%4===0)note(NOTES[step%16]/2);step++};play();timer=setInterval(play,480);b.setAttribute('aria-pressed',true)};
+$('seal').onclick=()=>{$('cover').classList.add('gone');document.body.style.overflow='';if(!timer)$('music').click()};
+document.body.style.overflow='hidden';
+function reply(){const t=T[L],v=id=>$(id).value,no=v('fc')==='no';
+ const ev=[...document.querySelectorAll('#fe input:checked')].map(i=>t[i.value]).join(', ');
+ const rows=[t.rsvpHead,t.fName+': '+v('fn'),t.fComing+': '+t[v('fc')],t.fSide+': '+t[v('fs')]];
+ if(!no){rows.push(t.fCount+': '+v('fg'));if(ev)rows.push(t.fEvents+': '+ev)}
+ $('rsvp').href='https://wa.me/'+RSVP_NUMBER+'?text='+encodeURIComponent(rows.join('\n'))}
+$('form').oninput=$('form').onchange=reply;
+/* invitation image */
+async function draw(){
+ const t=T[L],c=document.createElement('canvas');c.width=1080;c.height=1500;const x=c.getContext('2d');
+ const fam={en:'Cormorant Garamond',ur:'Noto Nastaliq Urdu',kn:'Noto Serif Kannada',te:'Noto Serif Telugu'}[L];
+ try{await Promise.all([document.fonts.load(`40px "${fam}"`,t.invite+t.groom),document.fonts.load('80px "Great Vibes"'),document.fonts.load('48px Amiri','بسم')])}catch(e){}
+ x.fillStyle='#f7cfdc';x.fillRect(0,0,1080,1500);
+ const arch=(i)=>{x.beginPath();x.moveTo(i,1500-i);x.lineTo(i,540);x.arc(540,540,540-i,Math.PI,0);x.lineTo(1080-i,1500-i);x.closePath()};
+ x.fillStyle='#fff8f4';arch(50);x.fill();x.strokeStyle='#b58a3c';x.lineWidth=5;x.stroke();x.lineWidth=2;arch(70);x.stroke();
+ x.textAlign='center';x.direction=L==='ur'?'rtl':'ltr';
+ const line=(s,y,size,col,f=fam)=>{x.fillStyle=col;x.font=`${size}px "${f}", serif`;const w=x.measureText(s).width;if(w>860)x.font=`${size*860/w}px "${f}", serif`;x.fillText(s,540,y)};
+ line('بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ',270,48,'#b58a3c','Amiri');
+ const words=t.blessing.split(' '),mid=Math.ceil(words.length/2);
+ line(words.slice(0,mid).join(' '),420,40,'#4d2436');line(words.slice(mid).join(' '),500,40,'#4d2436');
+ const nf=L==='en'?'Great Vibes':fam,ns=L==='en'?96:60;
+ const par=(s,y)=>{const w=s.split(' '),m=Math.ceil(w.length/2);line(w.slice(0,m).join(' '),y,30,'#4d2436');line(w.slice(m).join(' '),y+(L==='ur'?62:40),30,'#4d2436')};
+ line(t.groom,625,ns,'#8e2f57',nf);par(t.son+' '+PARENTS[L].g,690);line(t.and,800,40,'#4d2436');line(t.bride,880,ns,'#8e2f57',nf);par(t.daughter+' '+PARENTS[L].b,945);
+ const hands=new Image();hands.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(document.querySelector('svg[aria-label="Two hands holding each other"]').outerHTML.replace('width="100%"','xmlns="http://www.w3.org/2000/svg" width="720" height="300"'));
+ try{await hands.decode();x.drawImage(hands,230,1030,620,258)}catch(e){}
+ line(t.soon,1320,40,'#4d2436');line(t.closing,1390,30,'#8e2f57');
+ return c}
+$('save').onclick=async()=>{
+ const c=await draw(),blob=await new Promise(r=>c.toBlob(r,'image/png')),filename='wedding-invitation-'+L+'.png';
+ try{
+  if(window.claude){const dl=await claude.use('downloads');if(dl){await dl.save({filename,data:blob});return}}
+  else{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=filename;a.click();return}
+ }catch(e){}
+ const img=new Image();img.src=c.toDataURL();img.style.width='100%';img.alt='Wedding invitation';$('msg').replaceChildren('Press and hold the image to save it.',img)};
+setLang('en');tick();
+</script>
+</body>
+</html>
