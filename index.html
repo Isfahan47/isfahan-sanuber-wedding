@@ -177,6 +177,17 @@ body[data-lang=ur] #form legend{width:100%}
 #music svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 #music[aria-pressed=false] .on,#music[aria-pressed=true] .off{display:none}
 </style>
+<style>
+/* round speaker and theme buttons in the right corner */
+.bar{flex-wrap:nowrap;align-items:center}
+.bar #music,.bar #theme{flex:none;width:36px;height:36px;min-width:0;padding:0;border-radius:50%}
+.bar #music{margin-left:auto}
+@media (max-width:899px){.bar{justify-content:flex-start;padding:8px}}
+@media (min-width:900px){
+.bar #music,.bar #theme{position:absolute;top:50%;margin:-20px 0 0;width:40px;height:40px}
+.bar #theme{right:20px}.bar #music{right:70px}
+}
+</style>
 <script>
 /* FILL IN LATER: date like "2027-03-14T11:00:00+05:30", venue as a place name or address */
 const EVENTS=[
