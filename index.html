@@ -13,7 +13,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="color-scheme" content="only light">
+<meta name="color-scheme" content="light dark">
 <title>Isfahan and Sanuber Wedding Invitation</title>
 <meta name="claude:search" content="A wedding invitation website for Mohammed Isfahan Ahmed and Dr. Sanuber Samdhani Tiltil in English, Urdu, Kannada and Telugu. Guests open the cover, flip the invitation card, see the celebrations and play soft music. Royal baby pink with gold arches and falling petals.">
 <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Serif+Kannada:wght@400;600&family=Noto+Serif+Telugu:wght@400;600&display=swap" rel="stylesheet">
@@ -226,6 +226,8 @@ body[data-lang=ur] #form legend{width:100%}
 <style>
 /* stay light on phones set to dark mode, unless the moon button is pressed */
 :root:not([data-theme=dark]){color-scheme:only light}
+/* tells Samsung Internet the page handles dark mode itself */
+@media (prefers-color-scheme:dark){:root:not([data-theme=dark]){color-scheme:only light}}
 </style>
 <script>
 /* FILL IN LATER: date like "2027-03-14T11:00:00+05:30", time is the feast time (rukhsati: its own time) like "1:00 PM", venue as a place name or address */
@@ -324,7 +326,7 @@ function route(){const p=location.hash.slice(1),page=p==='invitation'||p==='rsvp
  document.querySelectorAll('[data-page]').forEach(m=>m.hidden=m.dataset.page!==page);scrollTo(0,0);
  if(page==='event')showEvent();else{if(page==='invitation'&&lastEvent)$('list').children[EVENTS.findIndex(e=>e.id===lastEvent)].scrollIntoView({block:'center'});lastEvent=''}}
 addEventListener('hashchange',route);route();
-function theme(dark){const b=$('theme');document.querySelector('meta[name=color-scheme]')?.setAttribute('content',dark?'dark':'only light');document.documentElement.dataset.theme=dark?'dark':'light';b.textContent=dark?'☀':'☾';b.setAttribute('aria-pressed',dark)}
+function theme(dark){const b=$('theme');document.documentElement.dataset.theme=dark?'dark':'light';b.textContent=dark?'☀':'☾';b.setAttribute('aria-pressed',dark)}
 $('theme').onclick=()=>{const dark=document.documentElement.dataset.theme!=='dark';theme(dark);try{localStorage.setItem('theme',dark?'dark':'light')}catch(e){}};
 try{theme(localStorage.getItem('theme')==='dark')}catch(e){}
 /* invitation image */
