@@ -46,7 +46,7 @@ section{max-width:440px;margin:0 auto;padding:48px 20px}
 <div id="cover"><p class="bism" lang="ar" dir="rtl">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p><button id="seal" dir="ltr" aria-label="Open the invitation">I &amp; S</button><p data-t="open"></p></div>
 <style>.ghost{background:none;color:var(--rose)}</style>
 <nav class="bar" aria-label="Language and music">
-<button data-l="en">English</button><button data-l="ur">اردو</button><button data-l="kn">ಕನ್ನಡ</button><button data-l="te">తెలుగు</button><button id="music" aria-pressed="false">♫ Music</button>
+<button data-l="en">English</button><button data-l="ur">اردو</button><button data-l="kn">ಕನ್ನಡ</button><button data-l="te">తెలుగు</button><button id="music" aria-pressed="false">♫ Music</button><button id="theme" aria-label="Dark mode" aria-pressed="false">☾</button>
 </nav>
 <main data-page="home">
 <section class="rise">
@@ -162,6 +162,16 @@ body[data-lang=ur] :is(.ev div,#form label>span,#form legend){text-align:right}
 body[data-lang=ur] #form label>span{display:block}
 body[data-lang=ur] #form legend{width:100%}
 </style>
+<style>
+/* dark mode */
+@media (max-width:899px){.bar{gap:4px;padding:8px 4px}.bar button{padding:4px 8px}#theme{min-width:34px}}
+:root[data-theme=dark]{color-scheme:dark;--pink:#2a1020;--blush:#22101b;--ivory:#361a2a;--rose:#f5a9c6;--ink:#fbe6ee;--gold:#d3aa5c}
+:root[data-theme=dark] body{background:linear-gradient(180deg,#1b0c15,#2a1020 50%,#1b0c15)}
+:root[data-theme=dark] #cover{background:linear-gradient(160deg,#1b0c15,#331427)}
+:root[data-theme=dark] .bar{background:#1b0c15ee}
+:root[data-theme=dark] #form :is(input[type=text],input[type=number],select){background:#22101b}
+:root[data-theme=dark] #seal{background:radial-gradient(circle at 35% 30%,#b4517a,#8e2f57 70%);color:#fff8f4}
+</style>
 <script>
 /* FILL IN LATER: date like "2027-03-14T11:00:00+05:30", venue as a place name or address */
 const EVENTS=[
@@ -240,6 +250,9 @@ $('form').oninput=()=>{$('rsvp').disabled=false;$('status').textContent=''};
 function route(){const p=location.hash.slice(1),page=p==='invitation'||p==='rsvp'?p:'home';
  document.querySelectorAll('[data-page]').forEach(m=>m.hidden=m.dataset.page!==page);scrollTo(0,0)}
 addEventListener('hashchange',route);route();
+function theme(dark){const b=$('theme');document.documentElement.dataset.theme=dark?'dark':'light';b.textContent=dark?'☀':'☾';b.setAttribute('aria-pressed',dark)}
+$('theme').onclick=()=>{const dark=document.documentElement.dataset.theme!=='dark';theme(dark);try{localStorage.setItem('theme',dark?'dark':'light')}catch(e){}};
+try{theme(localStorage.getItem('theme')==='dark')}catch(e){}
 /* invitation image */
 async function draw(){
  const t=T[L],c=document.createElement('canvas');c.width=1080;c.height=1500;const x=c.getContext('2d');
