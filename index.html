@@ -44,9 +44,11 @@ section{max-width:440px;margin:0 auto;padding:48px 20px}
 #cover p{color:var(--rose);font-size:1.2em}
 </style>
 <div id="cover"><p class="bism" lang="ar" dir="rtl">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p><button id="seal" dir="ltr" aria-label="Open the invitation">I &amp; S</button><p data-t="open"></p></div>
+<style>.ghost{background:none;color:var(--rose)}</style>
 <nav class="bar" aria-label="Language and music">
 <button data-l="en">English</button><button data-l="ur">اردو</button><button data-l="kn">ಕನ್ನಡ</button><button data-l="te">తెలుగు</button><button id="music" aria-pressed="false">♫ Music</button>
 </nav>
+<main data-page="home">
 <section class="rise">
 <div class="arch"><div><div class="ha">
 <p class="bism" lang="ar" dir="rtl">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
@@ -54,10 +56,13 @@ section{max-width:440px;margin:0 auto;padding:48px 20px}
 <h1 class="name big" data-t="gShort"></h1><p class="small" data-t="groom"></p><p data-t="and"></p><h1 class="name big" data-t="bShort"></h1><p class="small" data-t="bride"></p>
 </div><div class="hb"><div style="margin:14px -12px 0"><svg viewBox="0 30 360 150" width="100%" role="img" aria-label="Two hands holding each other"><path d="M0 62 L78 80 L70 142 L0 150 Z" fill="#4d2436" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M76 79 L90 82 L81 141 L68 142 Z" fill="#fff8f4" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M88 84 C112 86 128 74 150 74 C172 74 196 86 214 102 L212 134 C190 152 160 154 134 146 C116 140 100 138 83 138 Z" fill="#e8b996" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M360 56 L268 78 L276 134 L360 148 Z" fill="#e58fae" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M272 82 C252 86 236 80 214 80 C192 80 170 92 150 108 C142 116 148 128 160 124 L178 114 L172 142 C196 156 232 150 250 138 C258 133 266 132 275 132 Z" fill="#f3cdb0" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M170 116 C156 120 144 130 148 138 C153 146 166 136 178 128" fill="#f3cdb0" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M186 124 C172 128 160 138 164 146 C169 154 182 144 194 136" fill="#f3cdb0" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M204 128 C190 132 178 142 182 150 C187 158 200 148 212 140" fill="#f3cdb0" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M222 127 C208 131 196 141 200 149 C205 157 218 147 230 139" fill="#f3cdb0" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M138 77 C160 66 186 76 214 98 C224 107 216 118 204 112 C186 100 168 92 146 96" fill="#e8b996" stroke="#8e2f57" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M277 80 Q269 108 280 133.0" fill="none" stroke="#b58a3c" stroke-width="5" stroke-linecap="round"/><path d="M286 78 Q278 108 289 134.6" fill="none" stroke="#8e2f57" stroke-width="5" stroke-linecap="round"/><path d="M295 76 Q287 108 298 136.2" fill="none" stroke="#b58a3c" stroke-width="5" stroke-linecap="round"/><path d="M304 74 Q296 108 307 137.8" fill="none" stroke="#8e2f57" stroke-width="5" stroke-linecap="round"/><path d="M313 72 Q305 108 316 139.4" fill="none" stroke="#b58a3c" stroke-width="5" stroke-linecap="round"/><path d="M178 139 L190 150" fill="none" stroke="#b58a3c" stroke-width="5" stroke-linecap="round"/><circle cx="240" cy="108" r="9" fill="none" stroke="#9a4a2f" stroke-width="1.5"/><circle cx="240" cy="108" r="3" fill="#9a4a2f"/><circle cx="240" cy="93" r="1.8" fill="#9a4a2f"/><circle cx="253" cy="100" r="1.8" fill="#9a4a2f"/><circle cx="253" cy="116" r="1.8" fill="#9a4a2f"/><circle cx="240" cy="123" r="1.8" fill="#9a4a2f"/><circle cx="227" cy="116" r="1.8" fill="#9a4a2f"/><circle cx="227" cy="100" r="1.8" fill="#9a4a2f"/><path d="M225 112 C214 116 210 108 216 106" fill="none" stroke="#9a4a2f" stroke-width="1.5" stroke-linecap="round"/></svg></div>
 <p style="margin:14px 0 20px" data-t="soon"></p>
-<button data-t="view" onclick="document.getElementById('inv').scrollIntoView({behavior:'smooth'})"></button></div>
+<button data-t="view" onclick="location.hash='invitation'"></button></div>
 </div></div>
 </section>
 
+</main>
+<main data-page="invitation" hidden>
+<div class="split">
 <style>
 .card{perspective:1000px;cursor:pointer;max-width:360px;margin:0 auto;background:none}
 .flip{display:grid;transition:transform .9s;transform-style:preserve-3d}
@@ -78,16 +83,6 @@ section{max-width:440px;margin:0 auto;padding:48px 20px}
 </section>
 
 <style>
-body[data-lang=en] .person .name{font-size:2rem}.person .name{text-wrap:balance}
-.person{background:var(--ivory);border:1px solid var(--gold);border-radius:18px;padding:22px 14px;margin-bottom:14px}
-</style>
-<section class="wide"><h2 data-t="couple"></h2>
-<div class="pair">
-<div class="person"><p class="name" data-t="groom"></p><p data-t="gEdu"></p><p data-t="gJob"></p><p class="small" data-t="gCity"></p></div>
-<div class="person"><p class="name" data-t="bride"></p><p data-t="bEdu"></p><p data-t="bJob"></p><p class="small" data-t="bCity"></p></div>
-</div>
-</section>
-<style>
 #list{position:relative;text-align:start}
 #list::before{content:"";position:absolute;top:8px;bottom:8px;inset-inline-start:25px;border-inline-start:2px dashed var(--gold)}
 .ev{position:relative;display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
@@ -100,6 +95,17 @@ footer{padding:30px 20px 50px;color:var(--rose)}
 </style>
 <section class="wide"><h2 data-t="events"></h2><div id="list"></div></section>
 
+</div>
+<style>
+body[data-lang=en] .person .name{font-size:2rem}.person .name{text-wrap:balance}
+.person{background:var(--ivory);border:1px solid var(--gold);border-radius:18px;padding:22px 14px;margin-bottom:14px}
+</style>
+<section class="wide"><h2 data-t="couple"></h2>
+<div class="pair">
+<div class="person"><p class="name" data-t="groom"></p><p data-t="gEdu"></p><p data-t="gJob"></p><p class="small" data-t="gCity"></p></div>
+<div class="person"><p class="name" data-t="bride"></p><p data-t="bEdu"></p><p data-t="bJob"></p><p class="small" data-t="bCity"></p></div>
+</div>
+</section>
 <style>
 .count{display:flex;gap:10px;justify-content:center}
 .count div{width:92px;background:var(--rose);color:var(--ivory);border-radius:46px 46px 12px 12px;padding:18px 4px;border:1px solid var(--gold)}
@@ -109,6 +115,9 @@ footer{padding:30px 20px 50px;color:var(--rose)}
 <div class="count"><div><b id="d">—</b><span data-t="days"></span></div><div><b id="h">—</b><span data-t="hours"></span></div><div><b id="m">—</b><span data-t="mins"></span></div></div>
 </section>
 
+<section style="padding-top:0"><p><button data-t="rsvpTitle" onclick="location.hash='rsvp'"></button></p><p style="margin-top:16px"><button class="ghost" data-t="back" onclick="location.hash='home'"></button></p></section>
+</main>
+<main data-page="rsvp" hidden>
 <style>#rsvp{display:inline-block;text-decoration:none;color:var(--ivory);background:var(--rose);border:1px solid var(--gold);border-radius:99px;padding:10px 26px}</style>
 <section><h2 data-t="rsvpTitle"></h2><p style="margin-bottom:16px" data-t="rsvpNote"></p><style>
 #form{text-align:start;background:var(--ivory);border:1px solid var(--gold);border-radius:18px;padding:18px;margin-bottom:18px}
@@ -123,12 +132,15 @@ footer{padding:30px 20px 50px;color:var(--rose)}
 <label><span data-t="fSide"></span><select id="fs"><option value="groomSide" data-t="groomSide"></option><option value="brideSide" data-t="brideSide"></option></select></label>
 <fieldset><legend data-t="fEvents"></legend><div id="fe"></div></fieldset>
 </form>
-<a id="rsvp" data-t="rsvp" target="_blank" rel="noopener"></a></section>
+<a id="rsvp" data-t="rsvp" target="_blank" rel="noopener"></a><p style="margin-top:20px"><button class="ghost" data-t="back" onclick="location.hash='invitation'"></button></p></section>
+</main>
 <footer data-t="closing"></footer>
 
 <style>
 /* desktop version */
 @media (min-width:900px){
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:1200px;margin:0 auto;padding:0 32px;align-items:start}
+.split>section{width:100%;max-width:none;padding:56px 0}
 body{font-size:21px}body[data-lang=kn],body[data-lang=te],body[data-lang=ur]{font-size:19px}
 .bar{gap:12px;padding:12px}.bar button{font-size:17px;padding:5px 20px}
 section{max-width:760px;padding:72px 32px}
@@ -139,15 +151,17 @@ section.rise{max-width:1180px;min-height:calc(100vh - 70px);display:flex;align-i
 .ha{border-inline-end:1px solid var(--gold);padding-inline-end:40px}
 .hb>div{margin:0 0 24px!important}
 .card{max-width:100%}.face{min-height:460px;padding:44px 36px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;margin:20px 0}
-.face .amp{align-self:center}.two{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}.person{margin:0;padding:36px 24px}
-#list{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;text-align:center}
-#list::before{top:25px;bottom:auto;inset-inline:10%;border-inline-start:0;border-top:2px dashed var(--gold)}
-.ev{flex-direction:column;align-items:center;margin:0}.ev div{width:100%;flex:1;font-size:.9em}
 #form{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;padding:30px}
 #form fieldset{grid-column:1/-1}#fe{display:flex;flex-wrap:wrap;gap:8px 22px}
 }
+</style>
+<style>
+/* Urdu: text reads right to left, the page layout stays the same */
+body[data-lang=ur] :is(h1,h2,h3,p,legend,footer,button[data-t],a[data-t],span[data-t],option,select,input){direction:rtl;unicode-bidi:isolate}
+body[data-lang=ur] :is(.ev div,#form label>span,#form legend){text-align:right}
+body[data-lang=ur] #form label>span{display:block}
+body[data-lang=ur] #form legend{width:100%}
 </style>
 <script>
 /* FILL IN LATER: date like "2027-03-14T11:00:00+05:30", venue as a place name or address */
@@ -155,13 +169,13 @@ const EVENTS=[
  {id:'haldi',date:'',venue:''},{id:'mehendi',date:'',venue:''},
  {id:'nikah',date:'',venue:''},{id:'rukhsati',date:'',venue:''},{id:'walima',date:'',venue:''}];
 const T={
-en:{rsvpHead:"RSVP for Isfahan and Sanuber's wedding",fName:"Your name",fComing:"Are you attending?",yes:"Yes",no:"No",maybe:"Not sure yet",fCount:"Number of people, including you",fSide:"Which side?",groomSide:"Groom's side",brideSide:"Bride's side",fEvents:"Which events?",open:"Tap the seal to open",heroLine:"The wedding of",gShort:"Isfahan",bShort:"Sanuber",gOne:"Data Science graduate · Melbourne",bOne:"General Physician · Georgia",son:"S/o",daughter:"D/o",parTbd:"(parents' names to be added)",rsvpTitle:"RSVP",rsvpNote:"Let us know if you can join us.",rsvp:"Reply on WhatsApp",rsvpMsg:"Assalamu alaikum! I would love to attend Isfahan and Sanuber's wedding.",invite:'Together with their families, request the pleasure of your company at the wedding of',groom:'Mohammed Isfahan Ahmed',bride:'Dr. Sanuber Samdhani Tiltil',and:'&',soon:'Date and venue to be decided',view:'View invitation',invTitle:'The Invitation',tap:'Tap the card to open',blessing:'With the blessings of Allah, you are warmly invited to celebrate the marriage of',save:'Save invitation image',events:'Celebrations',date:'Date',venue:'Venue',tbd:'To be decided',map:'Directions',countTitle:'Until we celebrate',days:'Days',hours:'Hours',mins:'Minutes',countNote:'The countdown begins once the Nikah date is set.',couple:'The Couple',gEdu:'Master of Data Science, Australia',gJob:'Assistant Manager at Jasbe',gCity:'Melbourne, Australia',bEdu:'MBBS and MD, Georgia',bJob:'Practising General Physician',bCity:'Georgia',mel:'Melbourne',geo:'Georgia',closing:'We look forward to your presence and your duas.',
+en:{back:"Back",rsvpHead:"RSVP for Isfahan and Sanuber's wedding",fName:"Your name",fComing:"Are you attending?",yes:"Yes",no:"No",maybe:"Not sure yet",fCount:"Number of people, including you",fSide:"Which side?",groomSide:"Groom's side",brideSide:"Bride's side",fEvents:"Which events?",open:"Tap the seal to open",heroLine:"The wedding of",gShort:"Isfahan",bShort:"Sanuber",gOne:"Data Science graduate · Melbourne",bOne:"General Physician · Georgia",son:"S/o",daughter:"D/o",parTbd:"(parents' names to be added)",rsvpTitle:"RSVP",rsvpNote:"Let us know if you can join us.",rsvp:"Reply on WhatsApp",rsvpMsg:"Assalamu alaikum! I would love to attend Isfahan and Sanuber's wedding.",invite:'Together with their families, request the pleasure of your company at the wedding of',groom:'Mohammed Isfahan Ahmed',bride:'Dr. Sanuber Samdhani Tiltil',and:'&',soon:'Date and venue to be decided',view:'View invitation',invTitle:'The Invitation',tap:'Tap the card to open',blessing:'With the blessings of Allah, you are warmly invited to celebrate the marriage of',save:'Save invitation image',events:'Celebrations',date:'Date',venue:'Venue',tbd:'To be decided',map:'Directions',countTitle:'Until we celebrate',days:'Days',hours:'Hours',mins:'Minutes',countNote:'The countdown begins once the Nikah date is set.',couple:'The Couple',gEdu:'Master of Data Science, Australia',gJob:'Assistant Manager at Jasbe',gCity:'Melbourne, Australia',bEdu:'MBBS and MD, Georgia',bJob:'Practising General Physician',bCity:'Georgia',mel:'Melbourne',geo:'Georgia',closing:'We look forward to your presence and your duas.',
  mangni:'Engagement (Mangni)',haldi:'Haldi',mehendi:'Mehendi',nikah:'Nikah',rukhsati:'Rukhsati',walima:'Walima'},
-ur:{rsvpHead:"اصفہان اور صنوبر کی شادی کا جواب",fName:"آپ کا نام",fComing:"کیا آپ تشریف لائیں گے؟",yes:"جی ہاں",no:"نہیں",maybe:"ابھی طے نہیں",fCount:"آپ سمیت کتنے افراد",fSide:"کس طرف سے؟",groomSide:"دولہا والے",brideSide:"دلہن والے",fEvents:"کن تقریبات میں؟",open:"کھولنے کے لیے مہر کو چھوئیں",heroLine:"شادی خانہ آبادی",gShort:"اصفہان",bShort:"صنوبر",gOne:"ڈیٹا سائنس گریجویٹ · میلبورن",bOne:"جنرل فزیشن · جارجیا",son:"فرزند:",daughter:"دختر:",parTbd:"(والدین کے نام بعد میں)",rsvpTitle:"جواب دیں",rsvpNote:"ہمیں بتائیں کہ آپ تشریف لا رہے ہیں۔",rsvp:"واٹس ایپ پر جواب دیں",rsvpMsg:"السلام علیکم! میں اصفہان اور صنوبر کی شادی میں شرکت کروں گا/گی۔",invite:'اپنے اہلِ خانہ کے ساتھ آپ کو شادی کی تقریب میں شرکت کی دعوت دیتے ہیں',groom:'محمد اصفہان احمد',bride:'ڈاکٹر صنوبر صمدانی تلتل',and:'اور',soon:'تاریخ اور مقام بعد میں طے ہوں گے',view:'دعوت نامہ دیکھیں',invTitle:'دعوت نامہ',tap:'کارڈ کھولنے کے لیے چھوئیں',blessing:'اللہ کے فضل و کرم سے آپ کو نکاح کی خوشیوں میں شرکت کی پرخلوص دعوت ہے',save:'دعوت نامے کی تصویر محفوظ کریں',events:'تقریبات',date:'تاریخ',venue:'مقام',tbd:'بعد میں طے ہوگا',map:'راستہ دیکھیں',countTitle:'جشن میں باقی وقت',days:'دن',hours:'گھنٹے',mins:'منٹ',countNote:'نکاح کی تاریخ طے ہوتے ہی الٹی گنتی شروع ہوگی۔',couple:'دولہا اور دلہن',gEdu:'ماسٹر آف ڈیٹا سائنس، آسٹریلیا',gJob:'اسسٹنٹ منیجر، Jasbe',gCity:'میلبورن، آسٹریلیا',bEdu:'ایم بی بی ایس اور ایم ڈی، جارجیا',bJob:'جنرل فزیشن',bCity:'جارجیا',mel:'میلبورن',geo:'جارجیا',closing:'ہمیں آپ کی تشریف آوری اور دعاؤں کا انتظار رہے گا۔',
+ur:{back:"واپس",rsvpHead:"اصفہان اور صنوبر کی شادی کا جواب",fName:"آپ کا نام",fComing:"کیا آپ تشریف لائیں گے؟",yes:"جی ہاں",no:"نہیں",maybe:"ابھی طے نہیں",fCount:"آپ سمیت کتنے افراد",fSide:"کس طرف سے؟",groomSide:"دولہا والے",brideSide:"دلہن والے",fEvents:"کن تقریبات میں؟",open:"کھولنے کے لیے مہر کو چھوئیں",heroLine:"شادی خانہ آبادی",gShort:"اصفہان",bShort:"صنوبر",gOne:"ڈیٹا سائنس گریجویٹ · میلبورن",bOne:"جنرل فزیشن · جارجیا",son:"فرزند:",daughter:"دختر:",parTbd:"(والدین کے نام بعد میں)",rsvpTitle:"جواب دیں",rsvpNote:"ہمیں بتائیں کہ آپ تشریف لا رہے ہیں۔",rsvp:"واٹس ایپ پر جواب دیں",rsvpMsg:"السلام علیکم! میں اصفہان اور صنوبر کی شادی میں شرکت کروں گا/گی۔",invite:'اپنے اہلِ خانہ کے ساتھ آپ کو شادی کی تقریب میں شرکت کی دعوت دیتے ہیں',groom:'محمد اصفہان احمد',bride:'ڈاکٹر صنوبر صمدانی تلتل',and:'اور',soon:'تاریخ اور مقام بعد میں طے ہوں گے',view:'دعوت نامہ دیکھیں',invTitle:'دعوت نامہ',tap:'کارڈ کھولنے کے لیے چھوئیں',blessing:'اللہ کے فضل و کرم سے آپ کو نکاح کی خوشیوں میں شرکت کی پرخلوص دعوت ہے',save:'دعوت نامے کی تصویر محفوظ کریں',events:'تقریبات',date:'تاریخ',venue:'مقام',tbd:'بعد میں طے ہوگا',map:'راستہ دیکھیں',countTitle:'جشن میں باقی وقت',days:'دن',hours:'گھنٹے',mins:'منٹ',countNote:'نکاح کی تاریخ طے ہوتے ہی الٹی گنتی شروع ہوگی۔',couple:'دولہا اور دلہن',gEdu:'ماسٹر آف ڈیٹا سائنس، آسٹریلیا',gJob:'اسسٹنٹ منیجر، Jasbe',gCity:'میلبورن، آسٹریلیا',bEdu:'ایم بی بی ایس اور ایم ڈی، جارجیا',bJob:'جنرل فزیشن',bCity:'جارجیا',mel:'میلبورن',geo:'جارجیا',closing:'ہمیں آپ کی تشریف آوری اور دعاؤں کا انتظار رہے گا۔',
  mangni:'منگنی',haldi:'ہلدی',mehendi:'مہندی',nikah:'نکاح',rukhsati:'رخصتی',walima:'ولیمہ'},
-kn:{rsvpHead:"ಇಸ್ಫಹಾನ್ ಮತ್ತು ಸನೂಬರ್ ಮದುವೆಗೆ ಉತ್ತರ",fName:"ನಿಮ್ಮ ಹೆಸರು",fComing:"ನೀವು ಬರುತ್ತೀರಾ?",yes:"ಹೌದು",no:"ಇಲ್ಲ",maybe:"ಇನ್ನೂ ಖಚಿತವಿಲ್ಲ",fCount:"ನೀವು ಸೇರಿ ಎಷ್ಟು ಜನ",fSide:"ಯಾವ ಕಡೆಯವರು?",groomSide:"ವರನ ಕಡೆ",brideSide:"ವಧುವಿನ ಕಡೆ",fEvents:"ಯಾವ ಸಮಾರಂಭಗಳಿಗೆ?",open:"ತೆರೆಯಲು ಮುದ್ರೆಯನ್ನು ಮುಟ್ಟಿ",heroLine:"ವಿವಾಹ ಮಹೋತ್ಸವ",gShort:"ಇಸ್ಫಹಾನ್",bShort:"ಸನೂಬರ್",gOne:"ಡೇಟಾ ಸೈನ್ಸ್ ಪದವೀಧರ · ಮೆಲ್ಬರ್ನ್",bOne:"ಜನರಲ್ ಫಿಸಿಶಿಯನ್ · ಜಾರ್ಜಿಯಾ",son:"ಇವರ ಪುತ್ರ:",daughter:"ಇವರ ಪುತ್ರಿ:",parTbd:"(ಪೋಷಕರ ಹೆಸರು ಸೇರಿಸಬೇಕಿದೆ)",rsvpTitle:"ನಿಮ್ಮ ಉತ್ತರ",rsvpNote:"ನೀವು ಬರುತ್ತೀರಾ ಎಂದು ತಿಳಿಸಿ.",rsvp:"ವಾಟ್ಸ್ಆ್ಯಪ್‌ನಲ್ಲಿ ಉತ್ತರಿಸಿ",rsvpMsg:"ಅಸ್ಸಲಾಮು ಅಲೈಕುಮ್! ಇಸ್ಫಹಾನ್ ಮತ್ತು ಸನೂಬರ್ ಅವರ ಮದುವೆಗೆ ನಾನು ಬರುತ್ತೇನೆ.",invite:'ತಮ್ಮ ಕುಟುಂಬಗಳೊಂದಿಗೆ ವಿವಾಹ ಸಮಾರಂಭಕ್ಕೆ ನಿಮ್ಮನ್ನು ಆದರದಿಂದ ಆಹ್ವಾನಿಸುತ್ತಾರೆ',groom:'ಮೊಹಮ್ಮದ್ ಇಸ್ಫಹಾನ್ ಅಹ್ಮದ್',bride:'ಡಾ. ಸನೂಬರ್ ಸಮ್ದಾನಿ ತಿಲ್ತಿಲ್',and:'ಮತ್ತು',soon:'ದಿನಾಂಕ ಮತ್ತು ಸ್ಥಳ ಇನ್ನೂ ನಿರ್ಧರಿಸಬೇಕಿದೆ',view:'ಆಮಂತ್ರಣ ನೋಡಿ',invTitle:'ಆಮಂತ್ರಣ',tap:'ಕಾರ್ಡ್ ತೆರೆಯಲು ಮುಟ್ಟಿ',blessing:'ಅಲ್ಲಾಹನ ಅನುಗ್ರಹದಿಂದ, ಈ ವಿವಾಹ ಸಂಭ್ರಮಕ್ಕೆ ನಿಮಗೆ ಹೃತ್ಪೂರ್ವಕ ಸ್ವಾಗತ',save:'ಆಮಂತ್ರಣ ಚಿತ್ರ ಉಳಿಸಿ',events:'ಸಮಾರಂಭಗಳು',date:'ದಿನಾಂಕ',venue:'ಸ್ಥಳ',tbd:'ನಿರ್ಧರಿಸಬೇಕಿದೆ',map:'ದಾರಿ',countTitle:'ಸಂಭ್ರಮಕ್ಕೆ ಉಳಿದ ಸಮಯ',days:'ದಿನ',hours:'ಗಂಟೆ',mins:'ನಿಮಿಷ',countNote:'ನಿಕಾಹ್ ದಿನಾಂಕ ನಿಗದಿಯಾದ ನಂತರ ಕ್ಷಣಗಣನೆ ಆರಂಭವಾಗುತ್ತದೆ.',couple:'ವಧು ವರರು',gEdu:'ಮಾಸ್ಟರ್ ಆಫ್ ಡೇಟಾ ಸೈನ್ಸ್, ಆಸ್ಟ್ರೇಲಿಯಾ',gJob:'ಸಹಾಯಕ ವ್ಯವಸ್ಥಾಪಕ, Jasbe',gCity:'ಮೆಲ್ಬರ್ನ್, ಆಸ್ಟ್ರೇಲಿಯಾ',bEdu:'ಎಂಬಿಬಿಎಸ್ ಮತ್ತು ಎಂಡಿ, ಜಾರ್ಜಿಯಾ',bJob:'ಜನರಲ್ ಫಿಸಿಶಿಯನ್',bCity:'ಜಾರ್ಜಿಯಾ',mel:'ಮೆಲ್ಬರ್ನ್',geo:'ಜಾರ್ಜಿಯಾ',closing:'ನಿಮ್ಮ ಆಗಮನ ಮತ್ತು ದುಆಗಳನ್ನು ನಿರೀಕ್ಷಿಸುತ್ತೇವೆ.',
+kn:{back:"ಹಿಂದೆ",rsvpHead:"ಇಸ್ಫಹಾನ್ ಮತ್ತು ಸನೂಬರ್ ಮದುವೆಗೆ ಉತ್ತರ",fName:"ನಿಮ್ಮ ಹೆಸರು",fComing:"ನೀವು ಬರುತ್ತೀರಾ?",yes:"ಹೌದು",no:"ಇಲ್ಲ",maybe:"ಇನ್ನೂ ಖಚಿತವಿಲ್ಲ",fCount:"ನೀವು ಸೇರಿ ಎಷ್ಟು ಜನ",fSide:"ಯಾವ ಕಡೆಯವರು?",groomSide:"ವರನ ಕಡೆ",brideSide:"ವಧುವಿನ ಕಡೆ",fEvents:"ಯಾವ ಸಮಾರಂಭಗಳಿಗೆ?",open:"ತೆರೆಯಲು ಮುದ್ರೆಯನ್ನು ಮುಟ್ಟಿ",heroLine:"ವಿವಾಹ ಮಹೋತ್ಸವ",gShort:"ಇಸ್ಫಹಾನ್",bShort:"ಸನೂಬರ್",gOne:"ಡೇಟಾ ಸೈನ್ಸ್ ಪದವೀಧರ · ಮೆಲ್ಬರ್ನ್",bOne:"ಜನರಲ್ ಫಿಸಿಶಿಯನ್ · ಜಾರ್ಜಿಯಾ",son:"ಇವರ ಪುತ್ರ:",daughter:"ಇವರ ಪುತ್ರಿ:",parTbd:"(ಪೋಷಕರ ಹೆಸರು ಸೇರಿಸಬೇಕಿದೆ)",rsvpTitle:"ನಿಮ್ಮ ಉತ್ತರ",rsvpNote:"ನೀವು ಬರುತ್ತೀರಾ ಎಂದು ತಿಳಿಸಿ.",rsvp:"ವಾಟ್ಸ್ಆ್ಯಪ್‌ನಲ್ಲಿ ಉತ್ತರಿಸಿ",rsvpMsg:"ಅಸ್ಸಲಾಮು ಅಲೈಕುಮ್! ಇಸ್ಫಹಾನ್ ಮತ್ತು ಸನೂಬರ್ ಅವರ ಮದುವೆಗೆ ನಾನು ಬರುತ್ತೇನೆ.",invite:'ತಮ್ಮ ಕುಟುಂಬಗಳೊಂದಿಗೆ ವಿವಾಹ ಸಮಾರಂಭಕ್ಕೆ ನಿಮ್ಮನ್ನು ಆದರದಿಂದ ಆಹ್ವಾನಿಸುತ್ತಾರೆ',groom:'ಮೊಹಮ್ಮದ್ ಇಸ್ಫಹಾನ್ ಅಹ್ಮದ್',bride:'ಡಾ. ಸನೂಬರ್ ಸಮ್ದಾನಿ ತಿಲ್ತಿಲ್',and:'ಮತ್ತು',soon:'ದಿನಾಂಕ ಮತ್ತು ಸ್ಥಳ ಇನ್ನೂ ನಿರ್ಧರಿಸಬೇಕಿದೆ',view:'ಆಮಂತ್ರಣ ನೋಡಿ',invTitle:'ಆಮಂತ್ರಣ',tap:'ಕಾರ್ಡ್ ತೆರೆಯಲು ಮುಟ್ಟಿ',blessing:'ಅಲ್ಲಾಹನ ಅನುಗ್ರಹದಿಂದ, ಈ ವಿವಾಹ ಸಂಭ್ರಮಕ್ಕೆ ನಿಮಗೆ ಹೃತ್ಪೂರ್ವಕ ಸ್ವಾಗತ',save:'ಆಮಂತ್ರಣ ಚಿತ್ರ ಉಳಿಸಿ',events:'ಸಮಾರಂಭಗಳು',date:'ದಿನಾಂಕ',venue:'ಸ್ಥಳ',tbd:'ನಿರ್ಧರಿಸಬೇಕಿದೆ',map:'ದಾರಿ',countTitle:'ಸಂಭ್ರಮಕ್ಕೆ ಉಳಿದ ಸಮಯ',days:'ದಿನ',hours:'ಗಂಟೆ',mins:'ನಿಮಿಷ',countNote:'ನಿಕಾಹ್ ದಿನಾಂಕ ನಿಗದಿಯಾದ ನಂತರ ಕ್ಷಣಗಣನೆ ಆರಂಭವಾಗುತ್ತದೆ.',couple:'ವಧು ವರರು',gEdu:'ಮಾಸ್ಟರ್ ಆಫ್ ಡೇಟಾ ಸೈನ್ಸ್, ಆಸ್ಟ್ರೇಲಿಯಾ',gJob:'ಸಹಾಯಕ ವ್ಯವಸ್ಥಾಪಕ, Jasbe',gCity:'ಮೆಲ್ಬರ್ನ್, ಆಸ್ಟ್ರೇಲಿಯಾ',bEdu:'ಎಂಬಿಬಿಎಸ್ ಮತ್ತು ಎಂಡಿ, ಜಾರ್ಜಿಯಾ',bJob:'ಜನರಲ್ ಫಿಸಿಶಿಯನ್',bCity:'ಜಾರ್ಜಿಯಾ',mel:'ಮೆಲ್ಬರ್ನ್',geo:'ಜಾರ್ಜಿಯಾ',closing:'ನಿಮ್ಮ ಆಗಮನ ಮತ್ತು ದುಆಗಳನ್ನು ನಿರೀಕ್ಷಿಸುತ್ತೇವೆ.',
  mangni:'ನಿಶ್ಚಿತಾರ್ಥ (ಮಂಗ್ನಿ)',haldi:'ಹಲ್ದಿ',mehendi:'ಮೆಹಂದಿ',nikah:'ನಿಕಾಹ್',rukhsati:'ರುಖ್ಸತಿ',walima:'ವಲೀಮಾ'},
-te:{rsvpHead:"ఇస్ఫహాన్, సనూబర్ వివాహానికి సమాధానం",fName:"మీ పేరు",fComing:"మీరు వస్తున్నారా?",yes:"అవును",no:"లేదు",maybe:"ఇంకా తెలియదు",fCount:"మీతో కలిపి ఎంత మంది",fSide:"ఎవరి తరఫు?",groomSide:"వరుడి తరఫు",brideSide:"వధువు తరఫు",fEvents:"ఏ వేడుకలకు?",open:"తెరవడానికి ముద్రను తాకండి",heroLine:"వివాహ మహోత్సవం",gShort:"ఇస్ఫహాన్",bShort:"సనూబర్",gOne:"డేటా సైన్స్ గ్రాడ్యుయేట్ · మెల్బోర్న్",bOne:"జనరల్ ఫిజీషియన్ · జార్జియా",son:"కుమారుడు:",daughter:"కుమార్తె:",parTbd:"(తల్లిదండ్రుల పేర్లు చేర్చాలి)",rsvpTitle:"మీ సమాధానం",rsvpNote:"మీరు వస్తున్నారో తెలియజేయండి.",rsvp:"వాట్సాప్‌లో తెలియజేయండి",rsvpMsg:"అస్సలాము అలైకుమ్! ఇస్ఫహాన్, సనూబర్ వివాహానికి నేను వస్తాను.",invite:'తమ కుటుంబాలతో కలిసి వివాహ వేడుకకు మిమ్మల్ని సాదరంగా ఆహ్వానిస్తున్నారు',groom:'మొహమ్మద్ ఇస్ఫహాన్ అహ్మద్',bride:'డా. సనూబర్ సమ్దానీ తిల్తిల్',and:'మరియు',soon:'తేదీ మరియు వేదిక ఇంకా నిర్ణయించాల్సి ఉంది',view:'ఆహ్వానం చూడండి',invTitle:'ఆహ్వానం',tap:'కార్డు తెరవడానికి తాకండి',blessing:'అల్లాహ్ దీవెనలతో, ఈ వివాహ వేడుకకు మీకు హృదయపూర్వక స్వాగతం',save:'ఆహ్వాన చిత్రం సేవ్ చేయండి',events:'వేడుకలు',date:'తేదీ',venue:'వేదిక',tbd:'ఇంకా నిర్ణయించాలి',map:'దారి',countTitle:'వేడుకకు మిగిలిన సమయం',days:'రోజులు',hours:'గంటలు',mins:'నిమిషాలు',countNote:'నికాహ్ తేదీ ఖరారైన తర్వాత కౌంట్‌డౌన్ మొదలవుతుంది.',couple:'వధూవరులు',gEdu:'మాస్టర్ ఆఫ్ డేటా సైన్స్, ఆస్ట్రేలియా',gJob:'అసిస్టెంట్ మేనేజర్, Jasbe',gCity:'మెల్బోర్న్, ఆస్ట్రేలియా',bEdu:'ఎంబీబీఎస్ మరియు ఎండీ, జార్జియా',bJob:'జనరల్ ఫిజీషియన్',bCity:'జార్జియా',mel:'మెల్బోర్న్',geo:'జార్జియా',closing:'మీ రాక కోసం, మీ దువాల కోసం ఎదురుచూస్తున్నాం.',
+te:{back:"వెనుకకు",rsvpHead:"ఇస్ఫహాన్, సనూబర్ వివాహానికి సమాధానం",fName:"మీ పేరు",fComing:"మీరు వస్తున్నారా?",yes:"అవును",no:"లేదు",maybe:"ఇంకా తెలియదు",fCount:"మీతో కలిపి ఎంత మంది",fSide:"ఎవరి తరఫు?",groomSide:"వరుడి తరఫు",brideSide:"వధువు తరఫు",fEvents:"ఏ వేడుకలకు?",open:"తెరవడానికి ముద్రను తాకండి",heroLine:"వివాహ మహోత్సవం",gShort:"ఇస్ఫహాన్",bShort:"సనూబర్",gOne:"డేటా సైన్స్ గ్రాడ్యుయేట్ · మెల్బోర్న్",bOne:"జనరల్ ఫిజీషియన్ · జార్జియా",son:"కుమారుడు:",daughter:"కుమార్తె:",parTbd:"(తల్లిదండ్రుల పేర్లు చేర్చాలి)",rsvpTitle:"మీ సమాధానం",rsvpNote:"మీరు వస్తున్నారో తెలియజేయండి.",rsvp:"వాట్సాప్‌లో తెలియజేయండి",rsvpMsg:"అస్సలాము అలైకుమ్! ఇస్ఫహాన్, సనూబర్ వివాహానికి నేను వస్తాను.",invite:'తమ కుటుంబాలతో కలిసి వివాహ వేడుకకు మిమ్మల్ని సాదరంగా ఆహ్వానిస్తున్నారు',groom:'మొహమ్మద్ ఇస్ఫహాన్ అహ్మద్',bride:'డా. సనూబర్ సమ్దానీ తిల్తిల్',and:'మరియు',soon:'తేదీ మరియు వేదిక ఇంకా నిర్ణయించాల్సి ఉంది',view:'ఆహ్వానం చూడండి',invTitle:'ఆహ్వానం',tap:'కార్డు తెరవడానికి తాకండి',blessing:'అల్లాహ్ దీవెనలతో, ఈ వివాహ వేడుకకు మీకు హృదయపూర్వక స్వాగతం',save:'ఆహ్వాన చిత్రం సేవ్ చేయండి',events:'వేడుకలు',date:'తేదీ',venue:'వేదిక',tbd:'ఇంకా నిర్ణయించాలి',map:'దారి',countTitle:'వేడుకకు మిగిలిన సమయం',days:'రోజులు',hours:'గంటలు',mins:'నిమిషాలు',countNote:'నికాహ్ తేదీ ఖరారైన తర్వాత కౌంట్‌డౌన్ మొదలవుతుంది.',couple:'వధూవరులు',gEdu:'మాస్టర్ ఆఫ్ డేటా సైన్స్, ఆస్ట్రేలియా',gJob:'అసిస్టెంట్ మేనేజర్, Jasbe',gCity:'మెల్బోర్న్, ఆస్ట్రేలియా',bEdu:'ఎంబీబీఎస్ మరియు ఎండీ, జార్జియా',bJob:'జనరల్ ఫిజీషియన్',bCity:'జార్జియా',mel:'మెల్బోర్న్',geo:'జార్జియా',closing:'మీ రాక కోసం, మీ దువాల కోసం ఎదురుచూస్తున్నాం.',
  mangni:'నిశ్చితార్థం (మంగ్నీ)',haldi:'హల్దీ',mehendi:'మెహందీ',nikah:'నిఖా',rukhsati:'రుఖ్సతీ',walima:'వలీమా'}};
 const ICONS={
 mangni:'<circle cx="16" cy="20" r="8"/><path d="M12 8h8l-4 5z"/>',
@@ -180,7 +194,7 @@ let L='en';
 const $=id=>document.getElementById(id);
 function when(e,t){return e.date?new Date(e.date).toLocaleString(L+'-IN',{dateStyle:'full',timeStyle:'short'}):t.tbd}
 function setLang(l){
- L=l;const t=T[l];document.body.dataset.lang=l;document.documentElement.lang=l;document.body.dir=l==='ur'?'rtl':'ltr';
+ L=l;const t=T[l];document.body.dataset.lang=l;document.documentElement.lang=l;
  document.querySelectorAll('[data-t]').forEach(n=>n.textContent=t[n.dataset.t]);
  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
  $('list').replaceChildren(...EVENTS.map(e=>{const row=document.createElement('div');row.className='ev';row.innerHTML='<i><svg viewBox="0 0 32 32" aria-hidden="true">'+ICONS[e.id]+'</svg></i>';const d=document.createElement('div');row.append(d);
@@ -218,6 +232,9 @@ function reply(){const t=T[L],v=id=>$(id).value,no=v('fc')==='no';
  if(!no){rows.push(t.fCount+': '+v('fg'));if(ev)rows.push(t.fEvents+': '+ev)}
  $('rsvp').href='https://wa.me/'+RSVP_NUMBER+'?text='+encodeURIComponent(rows.join('\n'))}
 $('form').oninput=$('form').onchange=reply;
+function route(){const p=location.hash.slice(1),page=p==='invitation'||p==='rsvp'?p:'home';
+ document.querySelectorAll('[data-page]').forEach(m=>m.hidden=m.dataset.page!==page);scrollTo(0,0)}
+addEventListener('hashchange',route);route();
 /* invitation image */
 async function draw(){
  const t=T[L],c=document.createElement('canvas');c.width=1080;c.height=1500;const x=c.getContext('2d');
