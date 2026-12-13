@@ -46,7 +46,7 @@ section{max-width:440px;margin:0 auto;padding:48px 20px}
 <div id="cover"><p class="bism" lang="ar" dir="rtl">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p><button id="seal" dir="ltr" aria-label="Open the invitation">I &amp; S</button><p data-t="open"></p></div>
 <style>.ghost{background:none;color:var(--rose)}</style>
 <nav class="bar" aria-label="Language and music">
-<button data-l="en">English</button><button data-l="ur">اردو</button><button data-l="kn">ಕನ್ನಡ</button><button data-l="te">తెలుగు</button><button id="music" aria-pressed="false">♫ Music</button><button id="theme" aria-label="Dark mode" aria-pressed="false">☾</button>
+<button data-l="en">English</button><button data-l="ur">اردو</button><button data-l="kn">ಕನ್ನಡ</button><button data-l="te">తెలుగు</button><button id="music" aria-label="Music on or off" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M16 9l6 6M22 9l-6 6"/></svg></button><button id="theme" aria-label="Dark mode" aria-pressed="false">☾</button>
 </nav>
 <main data-page="home">
 <section class="rise">
@@ -171,6 +171,11 @@ body[data-lang=ur] #form legend{width:100%}
 :root[data-theme=dark] .bar{background:#1b0c15ee}
 :root[data-theme=dark] #form :is(input[type=text],input[type=number],select){background:#22101b}
 :root[data-theme=dark] #seal{background:radial-gradient(circle at 35% 30%,#b4517a,#8e2f57 70%);color:#fff8f4}
+</style>
+<style>
+#music,#theme{display:inline-grid;place-items:center;min-width:40px}
+#music svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#music[aria-pressed=false] .on,#music[aria-pressed=true] .off{display:none}
 </style>
 <script>
 /* FILL IN LATER: date like "2027-03-14T11:00:00+05:30", venue as a place name or address */
