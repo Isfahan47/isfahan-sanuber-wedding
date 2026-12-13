@@ -54,7 +54,7 @@ section{max-width:440px;margin:0 auto;padding:48px 20px}
 @keyframes pulse{50%{transform:scale(1.06)}}
 #cover p{color:var(--rose);font-size:1.2em}
 </style>
-<div id="cover"><p class="bism" lang="ar" dir="rtl">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p><button id="seal" dir="ltr" aria-label="Open the invitation">I &amp; S</button><p data-t="open"></p></div>
+<div id="cover"><p class="bism" lang="ar" dir="rtl">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p><button id="seal" dir="ltr" aria-label="Open the invitation">I &amp; S</button><p data-t="open"></p><svg class="finger" viewBox="0 0 48 60" aria-hidden="true"><path class="ripple" d="M10 14a14 14 0 0 1 28 0M15 14a9 9 0 0 1 18 0"/><path class="hand" d="M20 18a4 4 0 0 1 8 0v14c1-3 7-2 7 1 1-2.500 6-1.500 6 2 2-1.500 4 0 4 3v7c0 8-6 13-13 13h-4c-5 0-8-3-11-7l-8-11c-2-4 2-7 5-4l6 6z"/></svg></div>
 <style>.ghost{background:none;color:var(--rose)}</style>
 <nav class="bar" aria-label="Language and music">
 <button data-l="en">English</button><button data-l="ur">اردو</button><button data-l="kn">ಕನ್ನಡ</button><button data-l="te">తెలుగు</button><button id="music" aria-label="Music on or off" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M16 9l6 6M22 9l-6 6"/></svg></button><button id="theme" aria-label="Dark mode" aria-pressed="false">☾</button>
@@ -86,7 +86,7 @@ section{max-width:440px;margin:0 auto;padding:48px 20px}
 <section id="inv">
 <h2 data-t="invTitle"></h2>
 <div class="card" tabindex="0" role="button" aria-label="Turn the invitation card"><div class="flip">
-<div class="face"><p class="mono" dir="ltr">I &amp; S</p><p data-t="tap"></p></div>
+<div class="face"><p class="mono" dir="ltr">I &amp; S</p><p data-t="tap"></p><svg class="finger" viewBox="0 0 48 60" aria-hidden="true"><path class="ripple" d="M10 14a14 14 0 0 1 28 0M15 14a9 9 0 0 1 18 0"/><path class="hand" d="M20 18a4 4 0 0 1 8 0v14c1-3 7-2 7 1 1-2.500 6-1.500 6 2 2-1.500 4 0 4 3v7c0 8-6 13-13 13h-4c-5 0-8-3-11-7l-8-11c-2-4 2-7 5-4l6 6z"/></svg></div>
 <div class="face back"><p data-t="invite"></p><div class="two"><div><p class="name" data-t="groom"></p><p class="small" data-par="g"></p></div><p class="amp" data-t="and"></p><div><p class="name" data-t="bride"></p><p class="small" data-par="b"></p></div></div><p data-t="soon"></p></div>
 </div></div>
 <p style="margin-top:20px"><button id="save" data-t="save"></button></p>
@@ -235,6 +235,16 @@ body[data-lang=ur] #form legend{width:100%}
 @media (min-width:900px){#party{grid-column:1/-1}#guests{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}}
 body[data-lang=ur] :is(#done,#guests span){direction:rtl;text-align:right;unicode-bidi:isolate}
 </style>
+<style>
+/* pointing finger under "tap to open" */
+.finger{display:block;width:46px;height:58px;margin:4px auto 0;overflow:visible;cursor:pointer}
+.finger path{stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.finger .hand{fill:var(--ivory);animation:tapping 1.3s ease-in-out infinite}
+.finger .ripple{fill:none;animation:ripple 1.3s ease-in-out infinite}
+@keyframes tapping{0%,100%{transform:translateY(7px)}45%{transform:translateY(0)}}
+@keyframes ripple{0%,30%{opacity:0}50%{opacity:1}80%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.finger path{animation:none!important}}
+</style>
 <script>
 /* FILL IN LATER: date like "2027-03-14T11:00:00+05:30", time is the feast time (rukhsati: its own time) like "1:00 PM", venue as a place name or address */
 const EVENTS=[
@@ -373,6 +383,7 @@ $('save').onclick=async()=>{
   else{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=filename;a.click();return}
  }catch(e){}
  const img=new Image();img.src=c.toDataURL();img.style.width='100%';img.alt='Wedding invitation';$('msg').replaceChildren('Press and hold the image to save it.',img)};
+document.querySelector('#cover .finger').onclick=()=>$('seal').click();
 setLang('en');tick();
 </script>
 </body>
